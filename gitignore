@@ -1,0 +1,157 @@
+# =============== #
+# Unity Generated #
+# =============== #
+
+[Libraries]
+[Libraries]/
+[Libraries]/*
+[Libraries]/**
+
+[Libraries/]*
+[Libraries/**]
+[Libraries/**]
+
+[Libraries] # some weird cases
+Library/
+Library/**
+
+# Unity cache
+SysCache/
+SysCache/**
+
+# Build folders
+Build/
+Builds/
+Build/**
+
+# Temp folders
+Temp/
+Temp/**
+
+# Logs
+Logs/
+Logs/**
+
+# Unity Collaborate and Plastic SCM
+.collab/
+.collab/**
+
+# Visual Studio / JetBrains Rider
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Crash Reports
+Crashes/
+Crashes/**
+
+# Generated meta files outside Assets
+*.pidb.meta
+
+# Gradle / Android
+.gradle/
+.gradle/**
+build/
+build/**
+*.apk
+*.aab
+
+# iOS
+Pods/
+xcuserdata/
+DerivedData/
+
+# WebGL
+*.mem
+*.memgz
+*.unityweb
+*.jsgz
+*.data.gz
+*.wasm.gz
+
+# Thumbnails
+Assets/AssetStoreTools*
+Assets/StreamingAssets/aa/*
+Assets/ThumbnailCache/
+
+# TextMesh Pro auto-generated
+Assets/TextMesh Pro/**/Resources/*.asset
+Assets/TextMesh Pro/**/Resources/*/*.asset
+
+# Build artifacts
+obj/
+obj/**
+ExportedObj/
+ExportedObj/**
+
+# Cache
+.cache/
+cache/
+cache/**
+
+# Rider Unity plugin
+.idea/
+.idea/**
+
+# VS Code
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# Unity Search Settings
+search_data/
+search_data/**
+
+# Crash logs
+*.dmp
+*.nls
+*.obj
+
+# State files
+*.swp
+*.swo
+
+# Backups
+*.bak
+*.tmp
+*.temp
+*.orig
+
+# Mac meta files
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows meta files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Environment files
+.env
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+firebase.json
+firebaseapp.default.json
+
+# ========== #
+# Keep these #
+# ========== #
+!Assets/
+!Packages/
+!ProjectSettings/
+!*.unity
